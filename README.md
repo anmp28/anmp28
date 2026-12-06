@@ -1,23 +1,26 @@
-# Ancor Montalvo
+# Ancor Montalvo (4NC0R)
 
-Desarrollador de aplicaciones web, herramientas de productividad y sistemas Linux personalizados, con experiencia en edición y montaje de vídeo.
+Desarrollador web autodidacta, creador de sistemas Linux personalizados y proyectos interactivos.
 
-## Proyectos destacados
+## Proyectos principales
 
-| Proyecto | Descripción | Enlace |
-| :--- | :--- | :--- |
-| **Spain Invaders** | Juego arcade web interactivo desarrollado para navegador. | [Jugar](https://spain-invaders.ai.studio/) |
-| **Abalinux 12 Lite** | Distribución Linux ligera optimizada para equipos con recursos ajustados. | [Ver proyecto](https://abalinux12.ai.studio) |
-| **Multi-Converter** | Utilidad web para conversión rápida de formatos y archivos. | [Repositorio](https://github.com/anmp28/Multi-Converter) |
-| **PokéPulse HUD** | Extensión de navegador de código abierto con interfaz en tiempo real. | [Código](https://github.com/PokePulse-ext/PokePulse) |
+- **Ancor OS**: Distribución Linux ligera basada en Debian 12 (Bookworm) con soporte de 32 y 64 bits.
+  - Web oficial: [anmp28.github.io/ancor-os](https://anmp28.github.io/ancor-os/)
+  - Repo: [github.com/anmp28/ancor-os](https://github.com/anmp28/ancor-os)
+- **Abalinux 12 Lite**: Variante Linux ligera optimizada para rendimiento y fluidez ([abalinux12.ai.studio](https://abalinux12.ai.studio)).
+- **PokéClasics**: Juego de batallas Pokémon por turnos estilo clásico retro mejorado, con modo historia inicial con el Profesor Oak, Torre Batalla, monedas, logros, códigos, audio procedural y sprites de PMDCollab / SpriteCollab ([github.com/anmp28/pokeclasics](https://github.com/anmp28/pokeclasics)).
+- **PokéPulse HUD**: Extensión Manifest V3 para PokéSurvivor con overlay táctico ([github.com/PokePulse-ext/PokePulse](https://github.com/PokePulse-ext/PokePulse)).
+- **MultiConverter**: Utilidad web para conversión de formatos en el navegador ([github.com/anmp28/Multi-Converter](https://github.com/anmp28/Multi-Converter)).
+- **Spain Invaders**: Arcade retro en HTML5 Canvas ([spain-invaders.ai.studio](https://spain-invaders.ai.studio)).
+- **En Órbita**: Blog de divulgación sobre astronomía y exploración espacial ([enorbita360.blogspot.com](https://enorbita360.blogspot.com)).
 
-## Áreas de trabajo
+## Stack habitual
 
-* **Desarrollo Web y Utilidades:** HTML, CSS, JavaScript, herramientas de navegador y automatización.
-* **Sistemas y Linux:** Personalización de entornos Debian, optimización de rendimiento y creación de imágenes ISO.
-* **Edición de Vídeo:** Montaje, cortes dinámicos y optimización de flujo audiovisual en entornos Linux y web.
+- **Web**: HTML5, CSS3, JavaScript (ES6+), React, Tailwind CSS
+- **Sistemas y herramientas**: Linux (Debian), Git, GitHub, Vercel, GitHub Pages
+- **Otros**: Python, PHP, SQL, Firebase, Supabase
 
-## Contacto y enlaces
+## Contacto
 
-* **Portfolio:** [4nc0r.vercel.app](https://4nc0r.vercel.app)
-* **Correo:** `ancorpk@mail.ee`
+- Portfolio: [4nc0r.vercel.app](https://4nc0r.vercel.app)
+- Correo: ancorpk@mail.ee
